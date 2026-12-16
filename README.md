@@ -84,7 +84,10 @@ Crowded category; widgets and design quality are the difference. Contact import 
 
 ## Status
 
-Planning. The build spec is in [`docs/SPEC.md`](docs/SPEC.md).
+Version one is built and passes its tests in the web build: countdowns, repeating dates, days since, packing and
+moving lists, birthdays and anniversaries, gift ideas with a budget and a bought tick, reminders, and the Party
+Arcade. Countdowns are shared as text, not as a picture card yet. Reminders need a phone and haven't been tested on
+one. Not submitted to a store. The build spec is in [`docs/SPEC.md`](docs/SPEC.md).
 
 ---
 
