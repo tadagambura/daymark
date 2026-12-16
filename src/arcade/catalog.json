@@ -1,0 +1,134 @@
+{
+  "app": "daymark",
+  "title": "Party Arcade",
+  "emoji": "🎈",
+  "currency": {
+    "name": "Party points",
+    "one": "party point",
+    "emoji": "🎈"
+  },
+  "unlocks": "party decorations and card designs",
+  "games": [
+    {
+      "id": "gift-grab",
+      "name": "Gift Grab",
+      "emoji": "🎁",
+      "mechanic": "catch",
+      "tier": "free",
+      "how": "Catch the presents. Dodge the last-minute panic buys.",
+      "teaches": "Ideas noted early beat shopping the night before.",
+      "seconds": 45,
+      "flagship": true,
+      "pack": {
+        "file": "daymark/gift-grab.e54c82a6d5.json",
+        "sha256": "e54c82a6d5cb1899191c53ec128b88c743b8df1a4d1cc6274b18e4a098beea2e",
+        "bytes": 302
+      }
+    },
+    {
+      "id": "wrap-stack",
+      "name": "Present Pile",
+      "emoji": "🎀",
+      "mechanic": "stack",
+      "tier": "free",
+      "how": "Tap to drop each present on the pile. Keep it steady.",
+      "teaches": "One present at a time gets the whole list done.",
+      "seconds": 45,
+      "pack": {
+        "file": "daymark/wrap-stack.04b5f5a536.json",
+        "sha256": "04b5f5a536ee72e33e8eea9eedc628403e75bb03ca2fd873cadd0dd3e9e7b28a",
+        "bytes": 117
+      }
+    },
+    {
+      "id": "season-sort",
+      "name": "Season Sort",
+      "emoji": "🍂",
+      "mechanic": "sort",
+      "tier": "free",
+      "how": "Which season is it in the UK? Sort fast.",
+      "teaches": "Knowing what is coming up makes planning easier.",
+      "seconds": 45,
+      "pack": {
+        "file": "daymark/season-sort.000fb7f9bc.json",
+        "sha256": "000fb7f9bcd373777677e5e8627598c1d20220590066987b77e2eaa1fba0ae53",
+        "bytes": 625
+      }
+    },
+    {
+      "id": "time-guess",
+      "name": "Time Guess",
+      "emoji": "⏳",
+      "mechanic": "guess",
+      "tier": "arcade",
+      "how": "How many? Slide to your best guess.",
+      "teaches": "Big numbers feel smaller once you can picture them.",
+      "seconds": 45,
+      "pack": {
+        "file": "daymark/time-guess.1f9775c4ac.json",
+        "sha256": "1f9775c4ac2345e7aaaf2a4c1fc4b89d04508f61dff83ce032e36357c676a6b2",
+        "bytes": 693
+      }
+    },
+    {
+      "id": "date-smarts",
+      "name": "Date Smarts",
+      "emoji": "📅",
+      "mechanic": "quiz",
+      "tier": "arcade",
+      "how": "Quick questions about dates. Pick the right one.",
+      "teaches": "A few date facts save a lot of checking.",
+      "seconds": 45,
+      "pack": {
+        "file": "daymark/date-smarts.3780469bed.json",
+        "sha256": "3780469bed7c82b19dc476e84f2a7c3ce3bb01ab171d3dedb1f82b5c3bdd726f",
+        "bytes": 764
+      }
+    },
+    {
+      "id": "plan-it",
+      "name": "Plan It",
+      "emoji": "🗂️",
+      "mechanic": "order",
+      "tier": "arcade",
+      "how": "Put the steps in a sensible order.",
+      "teaches": "Big days go better in small steps.",
+      "seconds": 45,
+      "pack": {
+        "file": "daymark/plan-it.911340b1be.json",
+        "sha256": "911340b1becc661e90e49b8dfd4c8fc874ca81cbcc19c363657067a5ec904ef9",
+        "bytes": 311
+      }
+    },
+    {
+      "id": "occasion-pairs",
+      "name": "Occasion Pairs",
+      "emoji": "🃏",
+      "mechanic": "memory",
+      "tier": "arcade",
+      "how": "Match each occasion to what goes with it.",
+      "teaches": "Little traditions make a date worth counting to.",
+      "seconds": 45,
+      "pack": {
+        "file": "daymark/occasion-pairs.f0de9f6465.json",
+        "sha256": "f0de9f6465702c6d3d42e3fe1507bcffbfa52357fc4cecd89791d0827d277473",
+        "bytes": 222
+      }
+    },
+    {
+      "id": "flip-clock",
+      "name": "Flip Clock",
+      "emoji": "🕰️",
+      "mechanic": "sequence",
+      "tier": "arcade",
+      "how": "Watch the pattern, then repeat it.",
+      "teaches": "Memory is good. Writing it down is better.",
+      "seconds": 45,
+      "pack": {
+        "file": "daymark/flip-clock.baf5e528be.json",
+        "sha256": "baf5e528bef0d48e06814dd54b7d044dd90ad38602234e5dbb89f583dfd0645d",
+        "bytes": 102
+      }
+    }
+  ]
+}

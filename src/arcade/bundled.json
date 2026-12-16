@@ -1,0 +1,34 @@
+{
+ "gift-grab": {
+  "catcher": "🛍️",
+  "good": [
+   {
+    "e": "🎁",
+    "label": "present"
+   },
+   {
+    "e": "💌",
+    "label": "card"
+   },
+   {
+    "e": "🎂",
+    "label": "cake"
+   }
+  ],
+  "bad": [
+   {
+    "e": "🧦",
+    "label": "odd sock"
+   },
+   {
+    "e": "🥫",
+    "label": "tin of beans"
+   },
+   {
+    "e": "🪫",
+    "label": "flat battery"
+   }
+  ],
+  "tip": "When someone says they'd love something, write it down that day."
+ }
+}
